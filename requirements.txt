@@ -1,0 +1,6 @@
+slack_sdk
+gspread
+oauth2client
+python-dotenv
+black
+flake8
